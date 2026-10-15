@@ -4,7 +4,11 @@ Last Update: October 15th, 2026 - All statements are true on the day this docume
 
 ## What Merframe does and does not do
 
-Merframe reads game memory and the EE.log on your file system. This inherently sounds like a scary statement. To make a long story short: The same rules apply to every Warframe third-party app. [Since 2023, reading memory is not a specific clause](https://web.archive.org/web/20181230211511/https://www.warframe.com/eula) (2017 EULA, Section 2(h), names "areas of RAM") and generally falls under collecting information about the game by any means now. If you are not comfortable with that, don't use any third-party app.
+Merframe reads game memory and the EE.log on your file system. This inherently sounds like a scary statement. To make a long story short: The same rules apply to every Warframe third-party app. [Since 2023, reading memory is not a specific clause](https://web.archive.org/web/20181230211511/https://www.warframe.com/eula) (2017 EULA, Section 2(h), names "areas of RAM") and generally falls under collecting information about the game by any means now.
+
+**TL;DR If you are not comfortable with that, don't use any third-party app.** All further information seekers may find everything they need or are concerned with below.
+
+### What it does not do
 
 Merframe does not write to or inject into the process [Windows Source](https://github.com/akshualy/Merframe/blob/main/crates/wf-mem/src/windows.rs) (only PROCESS_VM_READ is requested)/[Linux Source](https://github.com/akshualy/Merframe/blob/main/crates/wf-mem/src/linux.rs). There is no input automation and no calls to DE's API except the public worldState. Merframe does not upload game or account data to third parties. All third parties are listed under [Privacy in the README](https://github.com/akshualy/Merframe#privacy).
 
