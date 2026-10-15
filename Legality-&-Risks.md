@@ -10,7 +10,7 @@ Merframe reads game memory and the EE.log on your file system. This inherently s
 
 ### What it does not do
 
-Merframe does not write to or inject into the process [Windows Source](https://github.com/akshualy/Merframe/blob/main/crates/wf-mem/src/windows.rs) (only PROCESS_VM_READ is requested)/[Linux Source](https://github.com/akshualy/Merframe/blob/main/crates/wf-mem/src/linux.rs). There is no input automation and no calls to DE's API except the public worldState. Merframe does not upload game or account data to third parties. All third parties are listed under [Privacy in the README](https://github.com/akshualy/Merframe#privacy).
+Merframe does not write to or inject into the process ([Windows Source](https://github.com/akshualy/Merframe/blob/main/crates/wf-mem/src/windows.rs) (only PROCESS_VM_READ is requested)/[Linux Source](https://github.com/akshualy/Merframe/blob/main/crates/wf-mem/src/linux.rs)). There is no input automation and no calls to DE's API except the public worldState. Merframe does not upload game or account data to third parties. All third parties are listed under [Privacy in the README](https://github.com/akshualy/Merframe#privacy).
 
 Memory holds way more than the game shows to a user. Merframe only displays what a player could also work out by hand from what the game shows them. If it can be done with pen and paper, Merframe may show it.
 
