@@ -64,6 +64,8 @@ Run it with the game open and sync your inventory by leaving a relay. You'll see
 
 Field names and event names are `snake_case`. Times are ISO 8601 in UTC, like `2026-10-26T18:04:11Z`. A field marked "or null" may be `null`.
 
+## Events
+
 ### `status`
 
 Sent on connect and whenever one of these changes.
