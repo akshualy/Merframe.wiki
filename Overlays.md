@@ -1,5 +1,3 @@
-# Overlays
-
 Merframe draws small windows over the game. Every overlay is also shown on the Overlays page of the app, in case you prefer a multi-monitor setup or your window manager is not supporting Merframe.
 
 ## Contents
