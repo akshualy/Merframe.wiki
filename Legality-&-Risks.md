@@ -1,5 +1,3 @@
-# Legality & Risks
-
 Last Update: November 2nd, 2026 - All statements are checked on the day this document was last updated. [The EULA can change, and you accept the new version on your next access to the game](https://www.warframe.com/en/eula) (Section 17, EU and UK residents get 30 days notice under Schedule A-1). Detection can change with any game update.
 
 ## What Merframe does and does not do
