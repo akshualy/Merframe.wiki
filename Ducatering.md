@@ -1,5 +1,3 @@
-# Ducatering
-
 Ducatering is a unique Merframe feature and stands for selling your spare Prime parts for Ducats at any relay's Ducat Kiosk, with an overlay advising you what is best to sell.
 
 ## Contents
