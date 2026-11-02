@@ -1,5 +1,3 @@
-# Event Feed for other applications
-
 Merframe can stream it's events to other programs on the PC. This could be Stream deck plugins, your own overlay, or scripts that act upon your trades. If it can read a URL, it can hook into the event system.
 
 ## Contents
