@@ -1,16 +1,16 @@
 # Legality & Risks
 
-Last Update: October 15th, 2026 - All statements are checked on the day this document was last updated. [The EULA can change with re-acceptance of it on the next login](https://www.warframe.com/en/eula) (Section 17), and detection can change with any game update.
+Last Update: November 2nd, 2026 - All statements are checked on the day this document was last updated. [The EULA can change, and you accept the new version on your next access to the game](https://www.warframe.com/en/eula) (Section 17, EU and UK residents get 30 days notice under Schedule A-1). Detection can change with any game update.
 
 ## What Merframe does and does not do
 
-Merframe reads game memory and the EE.log on your file system. This inherently sounds like a scary statement. To make a long story short: The same rules apply to every Warframe third-party app. [Since 2023, reading memory is not a specific clause](https://web.archive.org/web/20181230211511/https://www.warframe.com/eula) (2017 EULA, Section 2(h), names "areas of RAM") and generally falls under collecting information about the game by any means now.
+Merframe reads game memory and the `EE.log` the game writes to your file system. This inherently sounds like a scary statement. To make a long story short: The same rules apply to every Warframe third-party app. [Since 2023, reading memory is not a specific clause](https://web.archive.org/web/20181230211511/https://www.warframe.com/eula) (2017 EULA, Section 2(h), names "areas of RAM") and generally falls under collecting information about the game by any means now.
 
 **TL;DR If you are not comfortable with that, don't use any third-party app.** All further information seekers may find everything they need or are concerned with below.
 
 ### What it does not do
 
-Merframe does not write to or inject into the process ([Windows Source](https://github.com/akshualy/Merframe/blob/main/crates/wf-mem/src/windows.rs) (only PROCESS_VM_READ is requested)/[Linux Source](https://github.com/akshualy/Merframe/blob/main/crates/wf-mem/src/linux.rs)). There is no input automation and no calls to DE's API except the public worldState. Merframe does not upload game or account data to third parties. All third parties are listed under [Privacy in the README](https://github.com/akshualy/Merframe#privacy).
+Merframe does not write to or inject into the process - [Windows Source](https://github.com/akshualy/Merframe/blob/main/crates/wf-mem/src/windows.rs) (only PROCESS_QUERY_INFORMATION and PROCESS_VM_READ is requested)/[Linux Source](https://github.com/akshualy/Merframe/blob/main/crates/wf-mem/src/linux.rs) (`/proc/<pid>/mem` is opened read-only). There is no input automation and no calls to DE's API except the public worldState. Merframe does not upload game or account data to third parties. All third parties are listed under [Privacy in the README](https://github.com/akshualy/Merframe#privacy).
 
 Memory holds way more than the game shows to a user. Merframe only displays what a player could also work out by hand from what the game shows them. If it can be done with pen and paper, Merframe may show it.
 
@@ -27,11 +27,11 @@ This is virtually any Warframe third-party application. A public way to get auth
 Further clauses apply and have, to our knowledge, never been enforced against a tool:
 - DE licenses you to "access and use the Services, including any Content, for your personal entertainment purposes leveraging only the functionality of the Game and Services" (EULA, Section 6, License Grant). Merframe and other companion apps fall outside of that since they are not a feature the game has.
 - Reverse engineering is forbidden "except as otherwise permitted by applicable local law" (EULA, Section 7). Developing Merframe involved reverse engineering by a person residing in the European Union and was done through observing the running game. In the EU, observing a program you are licensed to run is [a statutory right that a contract can not remove](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0024) (Directive 2009/24/EC, Art. 5(3) and Art. 8). This only covers the reverse-engineering clause for the developer and does not change anything about the "collect information" clause of the EULA. Contributors outside of the EU should check their own law or precedents before working on the memory aspects of Merframe.
-- Storing "information that could be used to identify an individual [...] from other users" (EULA, Section 7) is forbidden. The trade log stores your trade partner's name. We ask you to not publish usernames alongside your trade history.
+- To "collect or store any information that could be used to identify an individual [...] from other users of the Services without their express permission" (EULA, Section 7) is forbidden. The trade log stores your trade partner's name. We ask you to not publish usernames alongside your trade history.
 
-Regardless of any specific clause, [EULA Section 21](https://www.warframe.com/en/eula) (Termination) and [Terms of Use Section 11](https://www.warframe.com/en/terms) (Account Termination) both allow Digital Extremes to terminate your account at any time, for any reason or none at all. Termination means the loss of all of your purchases with no refund (EULA, Section 21: "all payments and fees are non-refundable under all circumstances"). Appeals are to be made through the official support ticket system. Disputes go to arbitration in Singapore (EULA, Section 22), or to your home courts if you live in the EU or UK (EULA, Schedule A-1, Additional Terms for Residents of EU and UK).
+Regardless of any specific clause, [EULA Section 21](https://www.warframe.com/en/eula) (Termination) and [Terms of Use Section 11](https://www.warframe.com/en/terms) (Account Termination) both allow Digital Extremes to terminate your account at any time, for any reason or none at all. Termination means the loss of all of your purchases with no refund (EULA, Section 21: "Except to the extent required by law, all payments and fees are non-refundable under all circumstances"). Appeals are to be made through the official support ticket system. Disputes go to arbitration in Singapore (EULA, Section 22). Residents of the EU and UK may instead go to the English courts, and EU residents to the courts of their home country (EULA, Schedule A-1, Additional Terms for Residents of EU and UK). US residents have their own Schedule A-2.
 
-DE's policy page ([Third-Party Software and You](https://support.warframe.com/hc/en-us/articles/360030014351-Third-Party-Software-and-You)) refuses to publish an allowed or banned list of software on purpose. The stated rule is "If you use external software in conjunction with Warframe, then you do so at your own risk". "Hefty and final" bans apply to altering game files, cheating, exploiting and AFK farming. The EULA defines Cheating as an unfair advantage over other players (Section 8, Ownership). Merframe internalizes this with the "pen and paper" rule above.
+DE's policy page ([Third-Party Software and You](https://support.warframe.com/hc/en-us/articles/360030014351-Third-Party-Software-and-You), last edited April 13th, 2026) refuses to publish an allowed or banned list of software on purpose. The stated rule is "If you use external software in conjunction with Warframe, then you do so at your own risk". "Hefty and final" bans apply to altering game files, cheating, exploiting and AFK farming. The EULA defines Cheating as granting one user an unfair advantage over other users (Section 8, Ownership of the Services). Merframe internalizes this with the "pen and paper" rule above.
 
 ## Anticheat
 
@@ -43,7 +43,7 @@ The game client has no observed kernel driver. On Windows the game does not use 
 
 ### Process name detection
 
-A [list of blacklisted process names exists on Windows](https://forums.warframe.com/topic/44016-the-anti-cheating-system-a-guide-support-and-information/) (community guide, 2013, may be outdated), but Merframe is not known to be on it. By DE's own description, you land on this list if your program is tied to an exploit. Exposure to this grows with user count and is increased by the project being open-sourced (meaning that malicious forks that continue using the Merframe name may alter the memory actions taken and do something that will cause DE to ban the name for everyone).
+A [list of blacklisted process names exists on Windows](https://forums.warframe.com/topic/44016-the-anti-cheating-system-a-guide-support-and-information/) (community guide, 2013, may be outdated), but Merframe is not known to be on it. By DE's own description in the policy page above, a program lands on this list when it "is then discovered to be the source of a future exploit". Exposure to this grows with user count and is increased by the project being open-sourced (meaning that malicious forks that continue using the Merframe name may alter the memory actions taken and do something that will cause DE to ban the name for everyone).
 
 In the worst case: [A false positive ban stays in place until the support ticket is processed](https://support.warframe.com/hc/en-us/articles/360030014351-Third-Party-Software-and-You).
 
@@ -56,7 +56,7 @@ In the worst case: [A false positive ban stays in place until the support ticket
 
 AlecaFrame uses Overwolf, which then in turn reads game memory. This is not officially documented, but independent analysis ([WFHelper FAQ](https://wfhelper.com/faq), [Deftera186's Aleca on Linux notes](https://gist.github.com/Deftera186/b589b9147694484e772ab7e164402d20)) and our own inspection of `gep_warframeext.dll` show that process memory is opened and scanned for inventory data. This is what Merframe does as well.
 
-There is a commonly misquoted statement by DE in [their forum post on the 23rd August of 2022](https://forums.warframe.com/topic/1320042-third-party-software-and-you/). DE's involvement with Overwolf was limited to "conversations to ensure the EULA is not breached", and that the app is to be used "at your own risk". This means that there is no publicly known special treatment for or cooperation with Overwolf developers.
+There is a commonly misquoted statement by DE in [their forum post on the 23rd August of 2022](https://forums.warframe.com/topic/1320042-third-party-software-and-you/). DE's involvement with Overwolf "is simply that we've had conversations to ensure that Warframe's EULA and ToS are not being breached in any way", and the "at your own risk" rule applies to Overwolf apps as to all other third-party software. This means that there is no publicly known special treatment for or cooperation with Overwolf developers.
 
 The previous whitelist statement of the EULA confused people into misquoting it. There is no signature whitelist or other form of whitelist in the game client as of today.
 
@@ -64,8 +64,8 @@ All clauses that apply to AlecaFrame also apply to Merframe. A potential excepti
 
 ## All other tools
 
-[WFinfo](https://github.com/WFCD/WFinfo) or [Cephalon Cuda](https://www.nexusmods.com/warframe/mods/12) are lower in exposure/risk than Merframe, as they only screenshot and read EE.log.
-[WFHelper](https://wfhelper.com/faq) is higher in exposure/risk as they read the current account session token from memory and then call DE's internal inventory snapshot endpoint as the client.
+[WFinfo](https://github.com/WFCD/WFinfo) or [Cephalon Cuda](https://www.nexusmods.com/warframe/mods/12) are lower in exposure/risk than Merframe, as they only screenshot and read `EE.log`.
+[WFHelper](https://wfhelper.com/faq) is higher in exposure/risk as they read the current account session token (account id and nonce) from memory and then request the inventory from DE's API as the client would.
 
 ## What DE has enforced
 
