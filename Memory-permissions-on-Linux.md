@@ -1,5 +1,3 @@
-# Memory permissions on Linux
-
 Merframe reads the memory of the running game through `/proc/<pid>/mem`.
 With `kernel.yama.ptrace_scope` at 0 or 1, the default of most distributions, this works without any setup.
 Proton lets other processes of the same user read it's games/processes.
