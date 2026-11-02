@@ -1,5 +1,3 @@
-# Installing and Updating
-
 Downloads are on the [releases page](https://github.com/akshualy/Merframe/releases) and on the [Merframe website](https://yareli.net/merframe).
 
 ## Windows
