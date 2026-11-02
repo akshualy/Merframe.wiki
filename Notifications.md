@@ -1,5 +1,3 @@
-# Notifications
-
 Merframe can inform you about events in the game or on warframe.market as they happen. There's two separate setting setups for "where" and "what".
 
 ## Contents
