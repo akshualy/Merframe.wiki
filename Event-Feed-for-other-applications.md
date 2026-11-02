@@ -16,7 +16,7 @@ Merframe can stream it's events to other programs on the PC. This could be Strea
 For privacy reasons, the system is off by default. To enable it:
 1. Open your Settings and find the Event Feed section at the bottom
 2. Enable "Stream events for other programs on this PC"
-3. Confirm that the hint below the port field (can be left on the default) says `Streaming at http://127.0.01:28005/events`
+3. Confirm that the hint below the port field (can be left on the default) says `Streaming at http://127.0.0.1:28005/events`
 
 If there are any errors, you can try to change the port or run Merframe as administrator/sudo.
 
@@ -173,6 +173,30 @@ An Arbitration that is marked or that matches a filter is about to start or has 
 | `alert.slot.favourite` | bool | node is a favourite |
 | `alert.slot.matches` | bool | slot matches a filter |
 | `alert.slot.reminder` | bool | same as `alert.reminder` |
+
+
+### `arbitration_run_updated`
+
+The currently played Arbitration progressed in some form. Can be a reward rotation, a wave, a drone spawn or a change in enemy counts. This is what the Live Arbitration overlay draws. The run's `status` is `recording` until it ends.
+
+| Field | Type | Meaning |
+| --- | --- | --- |
+| `run.id` | string | stable id of the run |
+| `run.status` | string | `recording`, `completed`, `failed`, `aborted`, `ended` or `interrupted` |
+| `run.source` | string | `live` or `import` |
+| `run.planet`, `run.node`, `run.node_id`, `run.mission_type` | string or null | where |
+| `run.started_at` | time or null | when the run started |
+| `run.duration_secs` | number | seconds since the run started |
+| `run.complete_capture` | bool | Merframe saw the run from its start |
+| `run.rotations` | list | `index`, `at_secs`, `duration_secs` (or null) per rotation |
+| `run.reward_cycles` | integer or null | rotations completed |
+| `run.drone_spawns`, `run.enemy_spawns`, `run.peak_live_agents` | integer or null | spawn counts |
+| `run.host` | bool or null | user hosted the squad |
+| `run.boosters`, `run.notes`, `run.waves`, `run.samples` | lists | see the schema if needed, complex |
+
+### `arbitration_run_recorded`
+
+The run ended and Merframe saved it. Same `run` shape as `arbitration_run_updated`, with a final `status`.
 
 ### `timer_alert`
 
