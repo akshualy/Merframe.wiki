@@ -207,6 +207,25 @@ A world cycle with notifications enabled is about to change.
 | `ends_at` | time | when the current state ends |
 | `remaining_secs` | integer | seconds until then |
 
+### `reset_checklist_row_changed`
+
+A row/entry of the Reset Checklist changed (via progress, finish, or reset). This isn't sent for resets the player hasn't unlocked yet.
+
+| Field | Type | Meaning |
+| --- | --- | --- |
+| `id` | string | stable id of the row, like `sortie` or `archon_hunt` |
+| `name` | string | the row, as shown in Merframe |
+| `group` | string | `daily`, `weekly` or `sortie` |
+| `done` | bool | done for this reset |
+| `progress.kind` | string | `counted`, `remaining`, `yes_no`, `manual` or `unknown` |
+| `progress.done`, `progress.total` | integer | only for `counted`, how far along the player is |
+| `progress.left`, `progress.cap` | integer | only for `remaining`, how much the player can still get or use |
+| `progress.id`, `progress.checked` | string, bool | only for `manual`, for manually checked progress |
+
+Resets are not a separate event, but just a change from i.E. done=true to done=false.
+
+Hidden entries or settings do not change what is sent here.
+
 ### `market_auto_closed`
 
 Merframe closed a warframe.market order.
