@@ -24,7 +24,11 @@ Merframe draws small windows over the game. Every overlay is also shown on the O
 - `Always over the game`: In case Merframe thinks your Window Manager doesn't support overlays but you're sure that it actually does
 - `Only the Overlays tab`
 
-The note under the control tells you what the current session supports.
+"Monitor" has the choice "Automatic", and will list your other monitors should you desire to put it onto a different monitor.
+
+On base Wayland, your chosen Monitor may be ignored if the game is focused on a different one. There is no fix for this.
+
+On Hyprland, the space around an overlay may be blurred. Add `windowrule = no_blur on, match:title ^(Merframe .*)$` to your config to turn that off (on older Hyprland versions: `windowrule = noblur, title:^(Merframe .*)$`).
 
 ## Settings shared by all overlays
 
