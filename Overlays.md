@@ -35,12 +35,15 @@ On Hyprland, the space around an overlay may be blurred. Add `windowrule = no_bl
 - `Enable overlays` is for all overlays. Off disables every overlay (including in-game notifications).
 - `Only while the game is active` hides the overlay windows while Warframe is not the focused window.
 - `Overlay opacity`
-- `Placement`, per overlay: top left, top right, bottom left, bottom right.
-- `Text size` and `animations` under Settings -> Display apply to the overlays as well.
+- `Placement`, per overlay: top left, top right, bottom left, bottom right, center.
+- `Test`, per overlay: shows the overlay with example data so you can see how it looks and where it will show. Click `Stop` to hide it again.
+- `Text size` and `animations` under Settings -> General -> Display apply to the overlays as well.
 
 ## Relic Rewards
 
 Shown while the relic reward selection is open. It mirrors the rewards shown and highlights the recommended pick. It also shows Platinum and Ducat value of each reward, and whether the part is owned or still needed for a set.
+
+Rewards you've already picked during the current fissure will be reflected on this display.
 
 - `Show your Platinum and Ducats` shows your current balance in the overlay in the bottom right.
 - `Copy the rewards to the clipboard` writes the rewards and their platinum prices to your clipboard when the screen opens.
@@ -48,6 +51,8 @@ Shown while the relic reward selection is open. It mirrors the rewards shown and
 ## Relic Recommendation
 
 Shown while the relic select screen is on open. It ranks your relics for the fissure you picked/are running and shows the best ones.
+
+Relics you've already picked during the current fissure will be reflected on this display.
 
 - `Relics shown` allows you to adjust the amount between `3` and `10`.
 - `Owned refinement` or `Always Radiant` toggles whether Merframe calculates the payout as if you refine the relic first, or at the current refinement of your relic.
@@ -66,4 +71,4 @@ Shown while an Arbitration runs and for a brief moment after the run ends. It sh
 
 ## In-game notifications
 
-Notifications can be shown as an overlay in-game. Turn this on under Settings -> Notification Channels -> "In-game notification position" and pick which types to show (all enabled by default). It needs overlays enabled. For more information, you may read up on [Notifications](Notifications).
+Notifications can be shown as an overlay in-game. Turn this on under Settings -> Notifications -> "In-game notifications" and pick which types to show (all enabled by default). It needs overlays enabled. For more information, you may read up on [Notifications](Notifications).
