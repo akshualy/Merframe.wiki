@@ -12,7 +12,7 @@ Merframe can stream it's events to other programs on the PC. This could be Strea
 ## Turning it on
 
 For privacy reasons, the system is off by default. To enable it:
-1. Open your Settings and find the Event Feed section at the bottom
+1. Open your Settings and find the Event Feed section on the General tb
 2. Enable "Stream events for other programs on this PC"
 3. Confirm that the hint below the port field (can be left on the default) says `Streaming at http://127.0.0.1:28005/events`
 
@@ -100,7 +100,7 @@ The relic reward choice screen is open and Merframe ranked the options.
 | `screen.ranked` | list | the rewards on screen, best first |
 | `screen.account` | object or null | your `plat` and `ducats` |
 
-Every entry in `ranked` has `item` (`name`, `unique_name`, `prime`, and when known `ducats`, `market_slug`, `image_name`, `vault` as `vaulted`, `available` or `unknown`), `favourite`, `best` (the one Merframe highlights), `plat` and `set_plat` (or null), `ownership` (`owned`, `needed`, `needed_for_set`, `parent_owned`, or null) and `components` for a set.
+Every entry in `ranked` has `item` (`name`, `unique_name`, `prime`, and when known `ducats`, `market_slug`, `image_name`, `vault` as `vaulted`, `available` or `unknown`), `favourite`, `best` (the one Merframe highlights), `plat` and `set_plat` (or null), `ownership` (an object with `owned` and `needed` amounts and the bools `needed_for_set` and `parent_owned`, or null) and `components` for a set.
 
 I heavily recommend looking at a dump of this before deciding on how to use the information this has.
 
@@ -165,7 +165,7 @@ An Arbitration that is marked or that matches a filter is about to start or has 
 | `alert.slot.planet` | string or null | planet |
 | `alert.slot.mission_type` | string or null | mission type |
 | `alert.slot.faction` | string or null | faction |
-| `alert.slot.tier` | string | `S`, `A`, `B`, `C`, `D` or `F` |
+| `alert.slot.tier` | string | `S`, `A`, `B`, `C`, `D`, `SP` (Special) or `F` |
 | `alert.slot.starts` | time | start |
 | `alert.slot.ends` | time | end |
 | `alert.slot.favourite` | bool | node is a favourite |
@@ -190,6 +190,9 @@ The currently played Arbitration progressed in some form. Can be a reward rotati
 | `run.reward_cycles` | integer or null | rotations completed |
 | `run.drone_spawns`, `run.enemy_spawns`, `run.peak_live_agents` | integer or null | spawn counts |
 | `run.host` | bool or null | user hosted the squad |
+| `run.vitus` | integer or null | Vitus Essence of the run, `collected_vitus` if Merframe collected it, or `manual_vitus` if by hand |
+| `run.collected_vitus`, `run.manual_vitus` | integer or null | If you care about whether it was automatic or manual |
+| `run.rewards` | list or null | `item_type`, `name`, `count` for every reward of the run |
 | `run.boosters`, `run.notes`, `run.waves`, `run.samples` | lists | see the schema if needed, complex |
 
 ### `arbitration_run_recorded`
