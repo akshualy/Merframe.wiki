@@ -4,7 +4,7 @@ The [README](https://github.com/akshualy/Merframe#readme) covers downloading, bu
 
 ## Using Merframe
 
-- [Installing and Updating](Installing-and-Updating)
+- [Installing & Updating](Installing-&-Updating)
 - [Memory permissions on Linux](Memory-permissions-on-Linux)
 - [Overlays](Overlays)
 - [Notifications](Notifications)
