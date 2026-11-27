@@ -20,9 +20,11 @@ The overlay keeps track of the Ducats you earn as parts are marked and sold. Par
 
 The filters are on the Overlays page as part of the Ducatering card. The kiosk needs to be closed in order for changes in filters to take effect.
 
-- Most Ducats first: order by Ducat value instead of by Ducats per Platinum.
-- Hide above: parts selling on warframe.market for more than the configured amount are not considered, so you don't sell what you could trade.
-- Hide items you are selling: parts you have a warframe.market sell order for will not show up.
-- Hide parts of complete sets: parts whose set you own in full will not show up.
-- Hide sets above: sets that sell for more than this amount will not show up.
-- Copy names to the clipboard: you may turn this off if you'd rather search or type.
+- Sort the parts worth the most Ducats first (default on): order by Ducat value instead of by Ducats per Platinum.
+- Hide parts you are selling on warframe.market (default on).
+- Hide parts of weapons and Warframes you have not mastered yet (default on).
+- Hide parts of vaulted sets, unless Varzia offers the set right now (default on).
+- Parts of a set you own completely: `Sell for Ducats`, `Keep the set`, or `Keep when the set sells above` a Platinum amount (the default, at 30 Platinum).
+- Hide parts that sell for more than (default 10 Platinum): parts selling on warframe.market for more than the configured amount.
+- Hide parts worth fewer Ducats per Platinum than: 0 turns this off, which is the default.
+- Copy names to the clipboard (default on): you may turn this off if you'd rather search or type.
