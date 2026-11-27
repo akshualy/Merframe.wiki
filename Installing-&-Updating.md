@@ -20,7 +20,7 @@ The in-game overlays need X11 or XWayland. Proton runs the game under XWayland, 
 
 ## Updating
 
-The app offers you a self-installing update when one is available. You may disable this under Settings -> Prices and Data, or during any update offer. The About page has a button to check for updates manually at any time.
+The app offers you a self-installing update when one is available. You may disable this under Settings -> General -> Updates, or during any update offer. The About page has a button to check for updates manually at any time.
 
 The Arch package does not update itself. You'll have to install the next `.pkg.tar.zst` with `pacman -U` again.
 
@@ -31,4 +31,6 @@ The Arch package does not update itself. You'll have to install the next `.pkg.t
 | Linux | `~/.local/share/Merframe/` |
 | Windows | `%APPDATA%\Merframe\` |
 
-This folder has the SQLite database (`merframe.sqlite`), the last inventory as `inventory.json.gz`, the WFCD data and image cache, the settings (`merframe.json`), the warframe.market token (`market_token`), and Merframe's own log `merframe.log`. Deleting the directory resets Merframe. Please attach the Merframe log to bug reports.
+This folder has the SQLite database (`merframe.sqlite`), the last inventory as `inventory.json.gz`, the WFCD data and image cache, the settings (`merframe.json`), the warframe.market token (`market_token`) if Merframe is unable to store it in your OS keyring, and Merframe's own log `merframe.log`. Please attach the Merframe log to bug reports.
+
+You can delete your Merframe data through a button under Settings -> General -> Danger Zone. You may also manually delete the Merframe folder, but will need to manually remove the warframe market token from your OS keyring.
