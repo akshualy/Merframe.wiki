@@ -205,7 +205,7 @@ A world cycle with notifications enabled is about to change.
 
 | Field | Type | Meaning |
 | --- | --- | --- |
-| `name` | string | `Earth`, `Cetus`, `Orb Vallis`, `Cambion Drift`, `Duviri` or `Zariman` |
+| `name` | string | `Earth and Cetus`, `Orb Vallis`, `Cambion Drift`, `Duviri` or `Zariman` |
 | `next_state` | string | the state that comes next: `day`, `night`, `warm`, `cold`, `fass`, `vome`, `sorrow`, `fear`, `joy`, `anger`, `envy`, `corpus`, `grineer` |
 | `ends_at` | time | when the current state ends |
 | `remaining_secs` | integer | seconds until then |
