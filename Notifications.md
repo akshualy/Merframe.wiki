@@ -42,7 +42,13 @@ Each row is one filter. Tier, Location (any planet, Veil Proxima and other Railj
 
 ## Reward Alerts
 
-Notifies when an alert, invasion or event has one of the configured rewards. You may configure for Orokin Reactors, Orokin Catalysts, Exilus Adapters, weapons you still need for mastery, weapons outside the usual invasion pool, and any weapon part you add from the search box. The World page shows the matching missions in a separate card for them.
+Notifies when an alert, invasion or event has one of the configured rewards. You may configure for Orokin Reactors, Orokin Catalysts, Exilus Adapters, weapons, and any weapon part you add from the search box. The World page shows the matching missions in a separate card for them.
+
+`Weapons` has four choices:
+- `None`
+- `Missing for mastery, outside the usual invasion pool`: weapons you still need for mastery that invasions rarely give
+- `Missing for mastery` (default): any weapon you still need for mastery
+- `Any`: every weapon and weapon part, whether you need it or not.
 
 ## Arbitration Alerts
 
