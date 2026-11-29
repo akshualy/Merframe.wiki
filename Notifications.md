@@ -55,7 +55,7 @@ Notifies when an alert, invasion or event has one of the configured rewards. You
 Notifies about arbitrations that match every group below. An empty configuration group matches everything.
 
 - Mission types, Planets, Factions
-- Community tiers (S, A, B, C, D, Special and F). The tiers are from the Arbitrations Discord community, the rotation forecast is from browse.wf.
+- Community tiers (S, A, B, C, D, Special and F). The tiers are from [arbi.guide](https://arbi.guide) and are retrieved once a day, the rotation forecast is from browse.wf.
 - Specific nodes
 - `Only favourite nodes`
 
