@@ -24,6 +24,14 @@ The app offers you a self-installing update when one is available. You may disab
 
 The Arch package does not update itself. You'll have to install the next `.pkg.tar.zst` with `pacman -U` again.
 
+## Tray
+
+Merframe can keep running in your tray when you close the window, which keeps overlays and notifications working. The first time you close the window, Merframe will ask you whether it should minimize to the tray or quit.
+
+That answer will be remembered, but you can change it at any time under Settings -> General -> Tray -> "When you close the window": `Ask`, `Minimize to tray` or `Quit`. Through the tray icon you can show Merframe again or fully close it.
+
+If your desktop has no tray, closing the window always quits Merframe. Refer to your window manager's instructions on how to get a tray bar.
+
 ## Where Merframe data is
 
 | Platform | Directory |
