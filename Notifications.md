@@ -67,7 +67,7 @@ Marking a node as a favourite on the Arbitrations page or setting a reminder on 
 
 ## Cycle Timers
 
-Notifies once per cycle, before any phase you picked begins. Will work for Earth (Day, Night), Cetus (Day, Night), Orb Vallis (Warm, Cold), Cambion Drift (Fass, Vome), Duviri (Joy, Anger, Envy, Sorrow, Fear) and the Zariman (Corpus, Grineer). "Notify ahead of the phase" changes how early the notification is sent, allowing between 1 and 30 minutes advance notice.
+Notifies once per cycle, before any phase you picked begins. Will work for Earth and Cetus (Day, Night), Orb Vallis (Warm, Cold), Cambion Drift (Fass, Vome), Duviri (Joy, Anger, Envy, Sorrow, Fear) and the Zariman (Corpus, Grineer). "Notify ahead of the phase" changes how early the notification is sent, allowing between 1 and 30 minutes advance notice.
 
 ## Discord
 
