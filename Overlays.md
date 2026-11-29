@@ -4,6 +4,7 @@ Merframe draws small windows over the game. Every overlay is also shown on the O
 
 - [Where overlays work](#where-overlays-work)
 - [Settings shared by all overlays](#settings-shared-by-all-overlays)
+- [Broken overlays](#broken-overlays)
 - [Relic Rewards](#relic-rewards)
 - [Relic Recommendation](#relic-recommendation)
 - [Riven](#riven)
@@ -38,6 +39,14 @@ On Hyprland, the space around an overlay may be blurred. Add `windowrule = no_bl
 - `Placement`, per overlay: top left, top right, bottom left, bottom right, center.
 - `Test`, per overlay: shows the overlay with example data so you can see how it looks and where it will show. Click `Stop` to hide it again.
 - `Text size` and `animations` under Settings -> General -> Display apply to the overlays as well.
+
+Overlays can only show while Merframe is running. If you don't want to see the main window, you can minimize Merframe into the tray (Check [Installing & Updating](Installing-&-Updating#tray)).
+
+## Broken overlays
+
+If Warframe updates and significantly changes the system an Overlay relies on (for example, complete rework of the riven rolling system), it will result in Merframe being unable to work with it. The Overlay page itself will display how many Overlays currently do not work, and each Overlay itself on that page will have a marker if it is affected.
+
+There is nothing you can or need to do, the next Merframe update will contain a fix.
 
 ## Relic Rewards
 
