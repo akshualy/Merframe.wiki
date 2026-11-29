@@ -18,7 +18,7 @@ The overlay keeps track of the Ducats you earn as parts are marked and sold. Par
 
 ## Filters
 
-The filters are on the Overlays page as part of the Ducatering card. The kiosk needs to be closed in order for changes in filters to take effect.
+The filters are on the Overlays page as part of the Ducatering card. A `Total` in the top right displays what all parts of the list are worth in Plat and Ducats. The kiosk needs to be closed in order for changes in filters to take effect.
 
 - Sort the parts worth the most Ducats first (default on): order by Ducat value instead of by Ducats per Platinum.
 - Hide parts you are selling on warframe.market (default on).
